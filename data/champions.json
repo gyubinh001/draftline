@@ -1,0 +1,1488 @@
+{
+ "patch": "16.23.1",
+ "roles": [
+  "TOP",
+  "JUNGLE",
+  "MIDDLE",
+  "BOTTOM",
+  "SUPPORT"
+ ],
+ "count": 157,
+ "champions": [
+  {
+   "id": "Aatrox",
+   "name": "Aatrox",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Aatrox.png"
+  },
+  {
+   "id": "Ahri",
+   "name": "Ahri",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ahri.png"
+  },
+  {
+   "id": "Akali",
+   "name": "Akali",
+   "positions": [
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Akali.png"
+  },
+  {
+   "id": "Alistar",
+   "name": "Alistar",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Alistar.png"
+  },
+  {
+   "id": "Ambessa",
+   "name": "Ambessa",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ambessa.png"
+  },
+  {
+   "id": "Amumu",
+   "name": "Amumu",
+   "positions": [
+    "JUNGLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Amumu.png"
+  },
+  {
+   "id": "Anivia",
+   "name": "Anivia",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Anivia.png"
+  },
+  {
+   "id": "Annie",
+   "name": "Annie",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Annie.png"
+  },
+  {
+   "id": "Aphelios",
+   "name": "Aphelios",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Aphelios.png"
+  },
+  {
+   "id": "Ashe",
+   "name": "Ashe",
+   "positions": [
+    "BOTTOM",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ashe.png"
+  },
+  {
+   "id": "AurelionSol",
+   "name": "Aurelion Sol",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/AurelionSol.png"
+  },
+  {
+   "id": "Aurora",
+   "name": "Aurora",
+   "positions": [
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Aurora.png"
+  },
+  {
+   "id": "Azir",
+   "name": "Azir",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Azir.png"
+  },
+  {
+   "id": "Bard",
+   "name": "Bard",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Bard.png"
+  },
+  {
+   "id": "Blitzcrank",
+   "name": "Blitzcrank",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Blitzcrank.png"
+  },
+  {
+   "id": "Brand",
+   "name": "Brand",
+   "positions": [
+    "JUNGLE",
+    "MIDDLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Brand.png"
+  },
+  {
+   "id": "Braum",
+   "name": "Braum",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Braum.png"
+  },
+  {
+   "id": "Caitlyn",
+   "name": "Caitlyn",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Caitlyn.png"
+  },
+  {
+   "id": "Camille",
+   "name": "Camille",
+   "positions": [
+    "SUPPORT",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Camille.png"
+  },
+  {
+   "id": "Cassiopeia",
+   "name": "Cassiopeia",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Cassiopeia.png"
+  },
+  {
+   "id": "Chogath",
+   "name": "Cho'Gath",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Chogath.png"
+  },
+  {
+   "id": "Corki",
+   "name": "Corki",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Corki.png"
+  },
+  {
+   "id": "Darius",
+   "name": "Darius",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Darius.png"
+  },
+  {
+   "id": "Diana",
+   "name": "Diana",
+   "positions": [
+    "JUNGLE",
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Diana.png"
+  },
+  {
+   "id": "DrMundo",
+   "name": "Dr. Mundo",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/DrMundo.png"
+  },
+  {
+   "id": "Draven",
+   "name": "Draven",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Draven.png"
+  },
+  {
+   "id": "Ekko",
+   "name": "Ekko",
+   "positions": [
+    "JUNGLE",
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ekko.png"
+  },
+  {
+   "id": "Elise",
+   "name": "Elise",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Elise.png"
+  },
+  {
+   "id": "Ezreal",
+   "name": "Ezreal",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ezreal.png"
+  },
+  {
+   "id": "Fiddlesticks",
+   "name": "Fiddlesticks",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Fiddlesticks.png"
+  },
+  {
+   "id": "Fiora",
+   "name": "Fiora",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Fiora.png"
+  },
+  {
+   "id": "Galio",
+   "name": "Galio",
+   "positions": [
+    "MIDDLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Galio.png"
+  },
+  {
+   "id": "Gangplank",
+   "name": "Gangplank",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gangplank.png"
+  },
+  {
+   "id": "Garen",
+   "name": "Garen",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Garen.png"
+  },
+  {
+   "id": "Gnar",
+   "name": "Gnar",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gnar.png"
+  },
+  {
+   "id": "Gragas",
+   "name": "Gragas",
+   "positions": [
+    "JUNGLE",
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gragas.png"
+  },
+  {
+   "id": "Graves",
+   "name": "Graves",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Graves.png"
+  },
+  {
+   "id": "Gwen",
+   "name": "Gwen",
+   "positions": [
+    "JUNGLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Gwen.png"
+  },
+  {
+   "id": "Hecarim",
+   "name": "Hecarim",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Hecarim.png"
+  },
+  {
+   "id": "Hwei",
+   "name": "Hwei",
+   "positions": [
+    "MIDDLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Hwei.png"
+  },
+  {
+   "id": "Illaoi",
+   "name": "Illaoi",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Illaoi.png"
+  },
+  {
+   "id": "Irelia",
+   "name": "Irelia",
+   "positions": [
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Irelia.png"
+  },
+  {
+   "id": "Ivern",
+   "name": "Ivern",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ivern.png"
+  },
+  {
+   "id": "Janna",
+   "name": "Janna",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Janna.png"
+  },
+  {
+   "id": "JarvanIV",
+   "name": "Jarvan IV",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/JarvanIV.png"
+  },
+  {
+   "id": "Jax",
+   "name": "Jax",
+   "positions": [
+    "JUNGLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jax.png"
+  },
+  {
+   "id": "Jayce",
+   "name": "Jayce",
+   "positions": [
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jayce.png"
+  },
+  {
+   "id": "Jhin",
+   "name": "Jhin",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jhin.png"
+  },
+  {
+   "id": "Jinx",
+   "name": "Jinx",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jinx.png"
+  },
+  {
+   "id": "KSante",
+   "name": "K'Sante",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/KSante.png"
+  },
+  {
+   "id": "Kaisa",
+   "name": "Kai'Sa",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kaisa.png"
+  },
+  {
+   "id": "Kalista",
+   "name": "Kalista",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kalista.png"
+  },
+  {
+   "id": "Karma",
+   "name": "Karma",
+   "positions": [
+    "MIDDLE",
+    "SUPPORT",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Karma.png"
+  },
+  {
+   "id": "Karthus",
+   "name": "Karthus",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Karthus.png"
+  },
+  {
+   "id": "Kassadin",
+   "name": "Kassadin",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kassadin.png"
+  },
+  {
+   "id": "Kennen",
+   "name": "Kennen",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kennen.png"
+  },
+  {
+   "id": "Khazix",
+   "name": "Kha'Zix",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Khazix.png"
+  },
+  {
+   "id": "Kindred",
+   "name": "Kindred",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kindred.png"
+  },
+  {
+   "id": "Kled",
+   "name": "Kled",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kled.png"
+  },
+  {
+   "id": "KogMaw",
+   "name": "Kog'Maw",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/KogMaw.png"
+  },
+  {
+   "id": "Leblanc",
+   "name": "LeBlanc",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Leblanc.png"
+  },
+  {
+   "id": "LeeSin",
+   "name": "Lee Sin",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/LeeSin.png"
+  },
+  {
+   "id": "Leona",
+   "name": "Leona",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Leona.png"
+  },
+  {
+   "id": "Lillia",
+   "name": "Lillia",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Lillia.png"
+  },
+  {
+   "id": "Lissandra",
+   "name": "Lissandra",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Lissandra.png"
+  },
+  {
+   "id": "Locke",
+   "name": "Locke",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "inferred",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Locke.png"
+  },
+  {
+   "id": "Lucian",
+   "name": "Lucian",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Lucian.png"
+  },
+  {
+   "id": "Lulu",
+   "name": "Lulu",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Lulu.png"
+  },
+  {
+   "id": "Lux",
+   "name": "Lux",
+   "positions": [
+    "MIDDLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Lux.png"
+  },
+  {
+   "id": "Malphite",
+   "name": "Malphite",
+   "positions": [
+    "MIDDLE",
+    "SUPPORT",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Malphite.png"
+  },
+  {
+   "id": "Malzahar",
+   "name": "Malzahar",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Malzahar.png"
+  },
+  {
+   "id": "Maokai",
+   "name": "Maokai",
+   "positions": [
+    "JUNGLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Maokai.png"
+  },
+  {
+   "id": "Mel",
+   "name": "Mel",
+   "positions": [
+    "MIDDLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Mel.png"
+  },
+  {
+   "id": "Milio",
+   "name": "Milio",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Milio.png"
+  },
+  {
+   "id": "MissFortune",
+   "name": "Miss Fortune",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/MissFortune.png"
+  },
+  {
+   "id": "Mordekaiser",
+   "name": "Mordekaiser",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Mordekaiser.png"
+  },
+  {
+   "id": "Morgana",
+   "name": "Morgana",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Morgana.png"
+  },
+  {
+   "id": "Naafiri",
+   "name": "Naafiri",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Naafiri.png"
+  },
+  {
+   "id": "Nami",
+   "name": "Nami",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nami.png"
+  },
+  {
+   "id": "Nasus",
+   "name": "Nasus",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nasus.png"
+  },
+  {
+   "id": "Nautilus",
+   "name": "Nautilus",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nautilus.png"
+  },
+  {
+   "id": "Neeko",
+   "name": "Neeko",
+   "positions": [
+    "MIDDLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Neeko.png"
+  },
+  {
+   "id": "Nidalee",
+   "name": "Nidalee",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nidalee.png"
+  },
+  {
+   "id": "Nilah",
+   "name": "Nilah",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nilah.png"
+  },
+  {
+   "id": "Nocturne",
+   "name": "Nocturne",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Nocturne.png"
+  },
+  {
+   "id": "Olaf",
+   "name": "Olaf",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Olaf.png"
+  },
+  {
+   "id": "Orianna",
+   "name": "Orianna",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Orianna.png"
+  },
+  {
+   "id": "Ornn",
+   "name": "Ornn",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ornn.png"
+  },
+  {
+   "id": "Pantheon",
+   "name": "Pantheon",
+   "positions": [
+    "JUNGLE",
+    "MIDDLE",
+    "SUPPORT",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Pantheon.png"
+  },
+  {
+   "id": "Poppy",
+   "name": "Poppy",
+   "positions": [
+    "JUNGLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Poppy.png"
+  },
+  {
+   "id": "Pyke",
+   "name": "Pyke",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Pyke.png"
+  },
+  {
+   "id": "Qiyana",
+   "name": "Qiyana",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Qiyana.png"
+  },
+  {
+   "id": "Quinn",
+   "name": "Quinn",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Quinn.png"
+  },
+  {
+   "id": "Rakan",
+   "name": "Rakan",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Rakan.png"
+  },
+  {
+   "id": "Rammus",
+   "name": "Rammus",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Rammus.png"
+  },
+  {
+   "id": "RekSai",
+   "name": "Rek'Sai",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/RekSai.png"
+  },
+  {
+   "id": "Rell",
+   "name": "Rell",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Rell.png"
+  },
+  {
+   "id": "Renata",
+   "name": "Renata Glasc",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Renata.png"
+  },
+  {
+   "id": "Renekton",
+   "name": "Renekton",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Renekton.png"
+  },
+  {
+   "id": "Riven",
+   "name": "Riven",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Riven.png"
+  },
+  {
+   "id": "Rumble",
+   "name": "Rumble",
+   "positions": [
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Rumble.png"
+  },
+  {
+   "id": "Ryze",
+   "name": "Ryze",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ryze.png"
+  },
+  {
+   "id": "Sejuani",
+   "name": "Sejuani",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sejuani.png"
+  },
+  {
+   "id": "Senna",
+   "name": "Senna",
+   "positions": [
+    "BOTTOM",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Senna.png"
+  },
+  {
+   "id": "Seraphine",
+   "name": "Seraphine",
+   "positions": [
+    "BOTTOM",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Seraphine.png"
+  },
+  {
+   "id": "Sett",
+   "name": "Sett",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sett.png"
+  },
+  {
+   "id": "Shen",
+   "name": "Shen",
+   "positions": [
+    "SUPPORT",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Shen.png"
+  },
+  {
+   "id": "Shyvana",
+   "name": "Shyvana",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Shyvana.png"
+  },
+  {
+   "id": "Singed",
+   "name": "Singed",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Singed.png"
+  },
+  {
+   "id": "Sion",
+   "name": "Sion",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sion.png"
+  },
+  {
+   "id": "Sivir",
+   "name": "Sivir",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sivir.png"
+  },
+  {
+   "id": "Skarner",
+   "name": "Skarner",
+   "positions": [
+    "JUNGLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Skarner.png"
+  },
+  {
+   "id": "Smolder",
+   "name": "Smolder",
+   "positions": [
+    "BOTTOM",
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Smolder.png"
+  },
+  {
+   "id": "Sona",
+   "name": "Sona",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sona.png"
+  },
+  {
+   "id": "Soraka",
+   "name": "Soraka",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Soraka.png"
+  },
+  {
+   "id": "Swain",
+   "name": "Swain",
+   "positions": [
+    "BOTTOM",
+    "MIDDLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Swain.png"
+  },
+  {
+   "id": "Sylas",
+   "name": "Sylas",
+   "positions": [
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sylas.png"
+  },
+  {
+   "id": "Syndra",
+   "name": "Syndra",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Syndra.png"
+  },
+  {
+   "id": "TahmKench",
+   "name": "Tahm Kench",
+   "positions": [
+    "SUPPORT",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/TahmKench.png"
+  },
+  {
+   "id": "Taliyah",
+   "name": "Taliyah",
+   "positions": [
+    "JUNGLE",
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Taliyah.png"
+  },
+  {
+   "id": "Talon",
+   "name": "Talon",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Talon.png"
+  },
+  {
+   "id": "Taric",
+   "name": "Taric",
+   "positions": [
+    "MIDDLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Taric.png"
+  },
+  {
+   "id": "Thresh",
+   "name": "Thresh",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Thresh.png"
+  },
+  {
+   "id": "Tristana",
+   "name": "Tristana",
+   "positions": [
+    "BOTTOM",
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Tristana.png"
+  },
+  {
+   "id": "Trundle",
+   "name": "Trundle",
+   "positions": [
+    "JUNGLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Trundle.png"
+  },
+  {
+   "id": "Tryndamere",
+   "name": "Tryndamere",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Tryndamere.png"
+  },
+  {
+   "id": "TwistedFate",
+   "name": "Twisted Fate",
+   "positions": [
+    "BOTTOM",
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/TwistedFate.png"
+  },
+  {
+   "id": "Twitch",
+   "name": "Twitch",
+   "positions": [
+    "BOTTOM",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Twitch.png"
+  },
+  {
+   "id": "Udyr",
+   "name": "Udyr",
+   "positions": [
+    "JUNGLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Udyr.png"
+  },
+  {
+   "id": "Urgot",
+   "name": "Urgot",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Urgot.png"
+  },
+  {
+   "id": "Varus",
+   "name": "Varus",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Varus.png"
+  },
+  {
+   "id": "Vayne",
+   "name": "Vayne",
+   "positions": [
+    "BOTTOM",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Vayne.png"
+  },
+  {
+   "id": "Veigar",
+   "name": "Veigar",
+   "positions": [
+    "MIDDLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Veigar.png"
+  },
+  {
+   "id": "Vex",
+   "name": "Vex",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Vex.png"
+  },
+  {
+   "id": "Vi",
+   "name": "Vi",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Vi.png"
+  },
+  {
+   "id": "Viego",
+   "name": "Viego",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Viego.png"
+  },
+  {
+   "id": "Viktor",
+   "name": "Viktor",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Viktor.png"
+  },
+  {
+   "id": "Vladimir",
+   "name": "Vladimir",
+   "positions": [
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Vladimir.png"
+  },
+  {
+   "id": "Volibear",
+   "name": "Volibear",
+   "positions": [
+    "JUNGLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Volibear.png"
+  },
+  {
+   "id": "Warwick",
+   "name": "Warwick",
+   "positions": [
+    "JUNGLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Warwick.png"
+  },
+  {
+   "id": "MonkeyKing",
+   "name": "Wukong",
+   "positions": [
+    "JUNGLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/MonkeyKing.png"
+  },
+  {
+   "id": "Xayah",
+   "name": "Xayah",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Xayah.png"
+  },
+  {
+   "id": "Xerath",
+   "name": "Xerath",
+   "positions": [
+    "MIDDLE",
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Xerath.png"
+  },
+  {
+   "id": "XinZhao",
+   "name": "Xin Zhao",
+   "positions": [
+    "JUNGLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/XinZhao.png"
+  },
+  {
+   "id": "Yasuo",
+   "name": "Yasuo",
+   "positions": [
+    "BOTTOM",
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yasuo.png"
+  },
+  {
+   "id": "Yone",
+   "name": "Yone",
+   "positions": [
+    "MIDDLE",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yone.png"
+  },
+  {
+   "id": "Yorick",
+   "name": "Yorick",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yorick.png"
+  },
+  {
+   "id": "Yunara",
+   "name": "Yunara",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yunara.png"
+  },
+  {
+   "id": "Yuumi",
+   "name": "Yuumi",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yuumi.png"
+  },
+  {
+   "id": "Zaahen",
+   "name": "Zaahen",
+   "positions": [
+    "TOP"
+   ],
+   "positionSource": "inferred",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zaahen.png"
+  },
+  {
+   "id": "Zac",
+   "name": "Zac",
+   "positions": [
+    "JUNGLE",
+    "SUPPORT",
+    "TOP"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zac.png"
+  },
+  {
+   "id": "Zed",
+   "name": "Zed",
+   "positions": [
+    "JUNGLE",
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zed.png"
+  },
+  {
+   "id": "Zeri",
+   "name": "Zeri",
+   "positions": [
+    "BOTTOM"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zeri.png"
+  },
+  {
+   "id": "Ziggs",
+   "name": "Ziggs",
+   "positions": [
+    "BOTTOM",
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Ziggs.png"
+  },
+  {
+   "id": "Zilean",
+   "name": "Zilean",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zilean.png"
+  },
+  {
+   "id": "Zoe",
+   "name": "Zoe",
+   "positions": [
+    "MIDDLE"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zoe.png"
+  },
+  {
+   "id": "Zyra",
+   "name": "Zyra",
+   "positions": [
+    "SUPPORT"
+   ],
+   "positionSource": "metadata",
+   "art": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Zyra.png"
+  }
+ ]
+}

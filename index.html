@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Draftline - the Fearless Draft room for pro League of Legends</title>
+<meta name="description" content="Draftline is a draft room and scouting workspace for professional League of Legends coaches: Fearless Draft rules, real pro draft data, explainable pick and ban recommendations." />
+<link rel="stylesheet" href="web/css/app.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2322d3ee'/><text x='16' y='23' font-size='19' font-family='Arial' font-weight='bold' text-anchor='middle' fill='%2306121f'>D</text></svg>" />
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="brand-mark">D</div>
+    <div>Draftline<small>Fearless draft room</small></div>
+  </div>
+  <nav class="nav" id="nav">
+    <button data-view="draft" class="active">Draft room</button>
+    <button data-view="scouting">Scouting</button>
+    <button data-view="lab">Champion lab</button>
+    <button data-view="replay">Replay library</button>
+  </nav>
+  <div class="topbar-spacer"></div>
+  <div class="data-chip" id="data-chip">loading data…</div>
+</header>
+
+<main>
+  <!-- ============================ DRAFT ROOM ============================ -->
+  <section id="view-draft" class="view active">
+    <div class="panel series-bar">
+      <label class="field"><span>Series</span>
+        <select id="format-select">
+          <option value="BO1">Best of 1</option>
+          <option value="BO3" selected>Best of 3</option>
+          <option value="BO5">Best of 5</option>
+        </select>
+      </label>
+      <label class="field"><span>Fearless rules</span>
+        <select id="fearless-select">
+          <option value="off">Off (clean pool each game)</option>
+          <option value="picks" selected>Fearless picks (LCK / LPL)</option>
+          <option value="picks-bans">Hard fearless (LEC / LCS)</option>
+        </select>
+      </label>
+      <label class="field"><span>Our team</span>
+        <select id="our-team"></select>
+      </label>
+      <label class="field"><span>Opponent</span>
+        <select id="opponent-team"></select>
+      </label>
+      <div class="score">
+        <div class="side"><span class="dot blue"></span><span id="blue-team-label">Blue</span><span class="num" id="blue-score">0</span></div>
+        <span class="vs">VS</span>
+        <div class="side"><span class="num" id="red-score">0</span><span id="red-team-label">Red</span><span class="dot red"></span></div>
+      </div>
+      <button class="btn ghost small" id="swap-sides" title="Swap which side our team plays">Swap sides</button>
+      <button class="btn ghost small" id="new-series">New series</button>
+    </div>
+
+    <div class="draft-grid">
+      <div style="display:flex;flex-direction:column;gap:16px;min-width:0">
+        <div class="panel board" id="board"></div>
+
+        <div class="panel">
+          <div class="picker-tools">
+            <input type="search" id="champ-search" placeholder="Search champion…" autocomplete="off" />
+            <div class="rec-filters" id="role-filter">
+              <button class="btn small ghost active" data-role="">All roles</button>
+              <button class="btn small ghost" data-role="TOP">Top</button>
+              <button class="btn small ghost" data-role="JUNGLE">Jungle</button>
+              <button class="btn small ghost" data-role="MIDDLE">Mid</button>
+              <button class="btn small ghost" data-role="BOTTOM">Bot</button>
+              <button class="btn small ghost" data-role="SUPPORT">Support</button>
+            </div>
+          </div>
+          <div class="picker" id="picker"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="rec-head">
+          <h2>Recommendations</h2>
+          <div class="rec-filters">
+            <button class="btn small ghost active" id="league-all" data-league="ALL">All leagues</button>
+            <button class="btn small ghost" data-league="LCK">LCK</button>
+            <button class="btn small ghost" data-league="LEC">LEC</button>
+            <button class="btn small ghost" data-league="LCS">LCS</button>
+          </div>
+        </div>
+        <div class="rec-list" id="recs"></div>
+        <div class="panel-body tiny muted" id="rec-foot"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== SCOUTING ============================== -->
+  <section id="view-scouting" class="view">
+    <div class="scout-grid">
+      <div class="panel">
+        <div class="panel-head"><h2>Opponent</h2></div>
+        <div class="team-list" id="team-list"></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:16px;min-width:0">
+        <div class="panel">
+          <div class="panel-head">
+            <h2 id="scout-title">Select a team</h2>
+            <div style="margin-left:auto;display:flex;gap:8px">
+              <button class="btn small" id="load-into-draft">Use as opponent</button>
+              <button class="btn small primary" id="copy-report">Copy report</button>
+            </div>
+          </div>
+          <div class="panel-body" id="scout-body"><div class="empty-state">Pick a team on the left to build a scouting brief.</div></div>
+        </div>
+        <div class="panel">
+          <div class="panel-head"><h2>Markdown brief</h2><span class="tiny muted" style="margin-left:auto">ready for the team channel</span></div>
+          <div class="panel-body"><textarea class="markdown-out" id="scout-markdown" spellcheck="false"></textarea></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================ CHAMPION LAB =========================== -->
+  <section id="view-lab" class="view">
+    <div class="panel">
+      <div class="lab-filters">
+        <input type="search" id="lab-search" placeholder="Search champion…" />
+        <select id="lab-role">
+          <option value="">All roles</option>
+          <option value="TOP">Top</option>
+          <option value="JUNGLE">Jungle</option>
+          <option value="MIDDLE">Mid</option>
+          <option value="BOTTOM">Bot</option>
+          <option value="SUPPORT">Support</option>
+        </select>
+        <select id="lab-league">
+          <option value="ALL">All leagues</option>
+          <option value="LCK">LCK</option>
+          <option value="LEC">LEC</option>
+          <option value="LCS">LCS</option>
+          <option value="LTA North">LTA North</option>
+          <option value="LTA South">LTA South</option>
+        </select>
+        <select id="lab-window">
+          <option value="all">Full sample</option>
+          <option value="recent">Last 120 days</option>
+        </select>
+        <span class="tiny muted" id="lab-count" style="margin-left:auto"></span>
+      </div>
+      <div class="table-wrap">
+        <table class="grid" id="lab-table">
+          <thead>
+            <tr>
+              <th data-sort="name">Champion</th>
+              <th data-sort="roles">Role</th>
+              <th data-sort="picks">Picks</th>
+              <th data-sort="bans">Bans</th>
+              <th data-sort="presence">Presence</th>
+              <th data-sort="winRate">Win rate</th>
+              <th data-sort="blueWr">Blue</th>
+              <th data-sort="redWr">Red</th>
+              <th data-sort="firstPick">First pick</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================== REPLAY =============================== -->
+  <section id="view-replay" class="view">
+    <div class="panel">
+      <div class="lab-filters">
+        <input type="search" id="replay-search" placeholder="Team, event or champion…" />
+        <select id="replay-league">
+          <option value="">All events</option>
+        </select>
+        <span class="tiny muted" style="margin-left:auto" id="replay-count"></span>
+      </div>
+      <div class="replay-list" id="replay-list"></div>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast"></div>
+<script type="module" src="web/js/app.js"></script>
+</body>
+</html>

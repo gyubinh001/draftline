@@ -1,0 +1,25 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/js/scouting.js</file>
+  <line>42</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/scouting.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Draftline'</description>
+  <highlighted_element>Draftline</highlighted_element>
+  <language>JavaScript</language>
+  <offset>3</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/js/scouting.js</file>
+  <line>187</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/scouting.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Draftline'</description>
+  <highlighted_element>Draftline</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>9</length>
+</problem>
+</problems>

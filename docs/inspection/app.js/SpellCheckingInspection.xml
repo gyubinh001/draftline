@@ -1,0 +1,36 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>2</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Draftline'</description>
+  <highlighted_element>Draftline</highlighted_element>
+  <language>JavaScript</language>
+  <offset>3</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>18</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'draftline'</description>
+  <highlighted_element>draftline</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>21</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>294</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'offrole'</description>
+  <highlighted_element>offrole</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>62</offset>
+  <length>7</length>
+</problem>
+</problems>

@@ -1,0 +1,66 @@
+[0.086s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "com.intellij.util.lang.PathClassLoader"). To use archived non-system classes, this property must not be set
+2026-12-06 18:29:07,643 [   3507]   WARN - #c.i.o.v.n.p.FSRecords - Records storage [/workspace/.cache/JetBrains/WebStorm2025.3/caches/records.dat] was in use by process [OwnershipInfo{owner pid: 9, acquired at: 1796549291723}] which is not exist now (wasn't closed properly/crashed?) -> re-acquiring forcibly
+2026-12-06 18:29:07,691 [   3555]   WARN - #c.i.o.v.n.p.m.c.VFSContentStorageOverMMappedFile - Content map[/workspace/.cache/JetBrains/WebStorm2025.3/caches/content.dat.hashToId] is empty (or dropped) while content storage is not: re-building map from the storage
+2026-12-06 18:29:07,823 [   3687]   WARN - #c.i.o.v.n.p.PersistentFSLoader - [VFS load problem]: VFS wasn't safely shut down: records.wasClosedProperly is false
+2026-12-06 18:29:08,653 [   4517]   WARN - #c.i.o.v.n.p.PersistentFSLoader - [VFS load problem]: NOT_CLOSED_PROPERLY recovered, no problems remain
+Starting up WebStorm 2025.3 (build WS-253.28294.332)…done.
+Opening project….done.
+Initializing project…Using default project profile
+done.
+Inspecting with the 'Project Default' profile
+.Detected 0 package.json files under the project to install dependencies
+2026-12-06 18:29:19,567 [  15431]   WARN - #c.i.s.SpellCheckerManager - Couldn't load dictionary vue.dic with loader 'class org.jetbrains.vuejs.spellchecker.VueSpellcheckingDictionaryProvider'
+
+Scanning scope…
+2026-12-06 18:29:26,262 [  22126]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/SqlDefault.xml
+2026-12-06 18:29:26,262 [  22126]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/sassDefault.xml
+2026-12-06 18:29:26,269 [  22133]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/SqlDarcula.xml
+2026-12-06 18:30:02,534 [  58398]   WARN - #c.i.p.m.RemoteConfigService - Cannot get regional config for URL, use the URL by default: kotlinx.coroutines.TimeoutCancellationException: Timed out waiting for 30000 ms
+java.lang.Throwable: Control-flow exceptions (e.g. this class kotlinx.coroutines.TimeoutCancellationException) should never be logged. Instead, these should have been rethrown if caught.
+	at com.intellij.openapi.diagnostic.Logger.ensureNotControlFlow(Logger.java:504)
+	at com.intellij.idea.IdeaLogger.warn(IdeaLogger.java:150)
+	at com.intellij.packageChecker.model.RemoteConfigService.getRegionConfigUrl(RemoteConfigService.kt:49)
+	at com.intellij.packageChecker.model.RemoteConfigService.access$getRegionConfigUrl(RemoteConfigService.kt:22)
+	at com.intellij.packageChecker.model.RemoteConfigService$getRegionConfigUrl$1.invokeSuspend(RemoteConfigService.kt)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.internal.ScopeCoroutine.afterResume(Scopes.kt:36)
+	at kotlinx.coroutines.AbstractCoroutine.resumeWith(AbstractCoroutine.kt:101)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:47)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:98)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:610)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1194)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:906)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:775)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:762)
+Caused by: kotlinx.coroutines.TimeoutCancellationException: Timed out waiting for 30000 ms
+	at kotlinx.coroutines.TimeoutKt.TimeoutCancellationException(Timeout.kt:189)
+	at kotlinx.coroutines.TimeoutCoroutine.run(Timeout.kt:157)
+	at kotlinx.coroutines.EventLoopImplBase$DelayedRunnableTask.run(EventLoop.common.kt:505)
+	at kotlinx.coroutines.EventLoopImplBase.processNextEvent(EventLoop.common.kt:263)
+	at kotlinx.coroutines.DefaultExecutor.run(DefaultExecutor.kt:105)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+
+Analyzing code
+
+Done.
+
+2026-12-06 18:30:05,167 [  61031] SEVERE - #c.i.c.InspectionsResultUtil - Descriptions are missed for tools: MongoJSDeprecationInspection, MongoJSResolveInspection, MsBuiltinInspection, MsOrderByInspection, OraMissingBodyInspection, OraUnmatchedForwardDeclarationInspection, OraOverloadInspection, PgSelectFromProcedureInspection, MysqlParsingInspection, MysqlSpaceAfterFunctionNameInspection, MysqlLoadDataPathInspection
+java.lang.Throwable: Descriptions are missed for tools: MongoJSDeprecationInspection, MongoJSResolveInspection, MsBuiltinInspection, MsOrderByInspection, OraMissingBodyInspection, OraUnmatchedForwardDeclarationInspection, OraOverloadInspection, PgSelectFromProcedureInspection, MysqlParsingInspection, MysqlSpaceAfterFunctionNameInspection, MysqlLoadDataPathInspection
+	at com.intellij.openapi.diagnostic.Logger.error(Logger.java:375)
+	at com.intellij.codeInspection.InspectionsResultUtil.describeInspections(InspectionsResultUtil.java:98)
+	at com.intellij.codeInspection.InspectionApplicationBase.runAnalysis(InspectionApplicationBase.java:518)
+	at com.intellij.codeInspection.InspectionApplicationBase.runAnalysisOnScope(InspectionApplicationBase.java:451)
+	at com.intellij.codeInspection.InspectionApplicationBase.run(InspectionApplicationBase.java:233)
+	at com.intellij.codeInspection.InspectionApplicationBase.execute(InspectionApplicationBase.java:179)
+	at com.intellij.codeInspection.InspectionApplicationBase.startup(InspectionApplicationBase.java:138)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:507)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1491)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:2073)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2035)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+2026-12-06 18:30:05,168 [  61032] SEVERE - #c.i.c.InspectionsResultUtil - WebStorm 2025.3  Build #WS-253.28294.332
+2026-12-06 18:30:05,168 [  61032] SEVERE - #c.i.c.InspectionsResultUtil - JDK: 21.0.8; VM: OpenJDK 64-Bit Server VM; Vendor: JetBrains s.r.o.
+2026-12-06 18:30:05,168 [  61032] SEVERE - #c.i.c.InspectionsResultUtil - OS: Linux
+2026-12-06 18:30:05,177 [  61041] SEVERE - #c.i.c.InspectionsResultUtil - Last Action: 

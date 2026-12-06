@@ -1,0 +1,21 @@
+{
+  "name": "draftline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Draftline - a Fearless Draft room and scouting workspace for professional League of Legends, built on GRID match data.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/",
+    "serve": "python3 -m http.server 8080 --directory web",
+    "build:data": "python3 pipeline/extract.py && python3 pipeline/build_champions.py && python3 pipeline/aggregate.py",
+    "test:e2e": "node scripts/e2e.mjs",
+    "shots": "node scripts/shots.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.1"
+  }
+}

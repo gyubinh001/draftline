@@ -1,0 +1,69 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>289</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#picker')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>302</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#picker')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>503</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#replay-list')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2</offset>
+  <length>17</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>513</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#replay-list')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2</offset>
+  <length>17</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>672</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#scout-markdown')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>17</offset>
+  <length>20</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>726</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="JSJQueryEfficiency" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">JQuery selector can be optimized</problem_class>
+  <description>Duplicated jQuery selector</description>
+  <highlighted_element>$('#data-chip')</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2</offset>
+  <length>15</length>
+</problem>
+</problems>

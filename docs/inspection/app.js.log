@@ -1,0 +1,39 @@
+[0.042s][warning][cds] Archived non-system classes are disabled because the java.system.class.loader property is specified (value = "com.intellij.util.lang.PathClassLoader"). To use archived non-system classes, this property must not be set
+Starting up WebStorm 2025.3 (build WS-253.28294.332)…done.
+Opening project….done.
+Initializing project…Using default project profile
+done.
+Inspecting with the 'Project Default' profile
+.Detected 0 package.json files under the project to install dependencies
+2026-12-06 18:33:28,193 [  14007]   WARN - #c.i.s.SpellCheckerManager - Couldn't load dictionary vue.dic with loader 'class org.jetbrains.vuejs.spellchecker.VueSpellcheckingDictionaryProvider'
+
+Scanning scope…
+2026-12-06 18:33:33,591 [  19405]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/SqlDefault.xml
+2026-12-06 18:33:33,595 [  19409]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/sassDefault.xml
+2026-12-06 18:33:33,603 [  19417]   WARN - #c.i.o.e.c.i.EditorColorsManagerImpl - resource not found: colorSchemes/SqlDarcula.xml
+Fontconfig error: Cannot load default config file: No such file: (null)
+
+Analyzing code
+
+Done.
+
+2026-12-06 18:34:02,095 [  47909] SEVERE - #c.i.c.InspectionsResultUtil - Descriptions are missed for tools: MongoJSResolveInspection, MongoJSDeprecationInspection, MsOrderByInspection, MsBuiltinInspection, OraUnmatchedForwardDeclarationInspection, OraMissingBodyInspection, OraOverloadInspection, PgSelectFromProcedureInspection, MysqlSpaceAfterFunctionNameInspection, MysqlLoadDataPathInspection, MysqlParsingInspection
+java.lang.Throwable: Descriptions are missed for tools: MongoJSResolveInspection, MongoJSDeprecationInspection, MsOrderByInspection, MsBuiltinInspection, OraUnmatchedForwardDeclarationInspection, OraMissingBodyInspection, OraOverloadInspection, PgSelectFromProcedureInspection, MysqlSpaceAfterFunctionNameInspection, MysqlLoadDataPathInspection, MysqlParsingInspection
+	at com.intellij.openapi.diagnostic.Logger.error(Logger.java:375)
+	at com.intellij.codeInspection.InspectionsResultUtil.describeInspections(InspectionsResultUtil.java:98)
+	at com.intellij.codeInspection.InspectionApplicationBase.runAnalysis(InspectionApplicationBase.java:518)
+	at com.intellij.codeInspection.InspectionApplicationBase.runAnalysisOnScope(InspectionApplicationBase.java:451)
+	at com.intellij.codeInspection.InspectionApplicationBase.run(InspectionApplicationBase.java:233)
+	at com.intellij.codeInspection.InspectionApplicationBase.execute(InspectionApplicationBase.java:179)
+	at com.intellij.codeInspection.InspectionApplicationBase.startup(InspectionApplicationBase.java:138)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.exec(CompletableFuture.java:1796)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:507)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1491)
+	at java.base/java.util.concurrent.ForkJoinPool.scan(ForkJoinPool.java:2073)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2035)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+2026-12-06 18:34:02,097 [  47911] SEVERE - #c.i.c.InspectionsResultUtil - WebStorm 2025.3  Build #WS-253.28294.332
+2026-12-06 18:34:02,097 [  47911] SEVERE - #c.i.c.InspectionsResultUtil - JDK: 21.0.8; VM: OpenJDK 64-Bit Server VM; Vendor: JetBrains s.r.o.
+2026-12-06 18:34:02,099 [  47913] SEVERE - #c.i.c.InspectionsResultUtil - OS: Linux
+2026-12-06 18:34:02,100 [  47914] SEVERE - #c.i.c.InspectionsResultUtil - Last Action: 

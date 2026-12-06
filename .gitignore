@@ -1,0 +1,13 @@
+# Licensed GRID match data (never commit): see README
+stl-hackathon-2026-grid-starter/
+build/
+*.zst
+*.jsonl
+*.parquet
+*.sqlite
+*.duckdb
+node_modules/
+
+# JetBrains workspace-local state (project config itself is committed on purpose)
+.idea/workspace.xml
+.idea/shelf/

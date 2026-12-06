@@ -1,0 +1,25 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>179</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="HtmlUnknownAttribute" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unknown attribute</problem_class>
+  <description>Attribute EXTERNAL_FRAGMENT is not allowed here</description>
+  <highlighted_element>EXTERNAL_FRAGMENT</highlighted_element>
+  <language>XML</language>
+  <offset>52</offset>
+  <length>1</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>409</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="HtmlUnknownAttribute" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unknown attribute</problem_class>
+  <description>Attribute extra is not allowed here</description>
+  <highlighted_element>extra</highlighted_element>
+  <language>XML</language>
+  <offset>34</offset>
+  <length>1</length>
+</problem>
+</problems>

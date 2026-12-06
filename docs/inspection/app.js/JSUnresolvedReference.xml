@@ -1,0 +1,36 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>529</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable seriesId #loc</description>
+  <highlighted_element>seriesId</highlighted_element>
+  <language>JavaScript</language>
+  <offset>37</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>530</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable seriesId #loc</description>
+  <highlighted_element>seriesId</highlighted_element>
+  <language>JavaScript</language>
+  <offset>35</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/web/js/app.js</file>
+  <line>726</line>
+  <module>draftline</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/web/js/app.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable counts #loc</description>
+  <highlighted_element>counts</highlighted_element>
+  <language>JavaScript</language>
+  <offset>118</offset>
+  <length>6</length>
+</problem>
+</problems>
