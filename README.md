@@ -3,6 +3,8 @@
 **A Fearless Draft room and scouting workspace for professional League of Legends.**
 Built for the *Cloud9 x JetBrains: Sky's The Limit* hackathon, Category 2 — *Macro Scouting & Draft Management System*.
 
+**[Live demo](https://gyubinh001.github.io/draftline/)** · **[2-minute demo video](https://youtu.be/LTjSgJKBqDc)** · **[Devpost submission](https://devpost.com/software/draftline-e8dsu1)** · MIT licensed
+
 Draftline replaces the spreadsheet-and-Discord workflow a pro coaching staff uses during a best-of-three or best-of-five. It runs the draft board with real Fearless rules, keeps the series state honest, and puts the numbers a coach actually needs (presence, lane matchups, pair synergy, opponent pool, fearless resource cost) on screen at the moment of the pick — with the reasoning attached to every suggestion.
 
 ![Draft room](docs/screenshots/03-draft-with-teams.png)
@@ -71,7 +73,7 @@ The analytics are built from the official GRID starter set for this hackathon
 That data is licensed for building the hackathon project only, so **it is never committed here**. What is committed is the aggregate the app ships with:
 
 ```
-data/manifest.json          coverage: 1,680 games, 735 series, 155 champions, 45 teams
+data/manifest.json          coverage: 1,680 games, 735 series, 156 champions, 45 teams
 data/champions.json         champion identity, art path, role priors
 data/champion_stats.json    presence, win rate, roles, sides, first-pick, per league
 data/team_profiles.json     45 team profiles (pools, objectives, tempo, form)
@@ -95,7 +97,7 @@ Pipeline:
 2. `pipeline/build_champions.py` — champion identity from Data Dragon; role priors from public champion metadata, with champions that have none yet inferred from the role slots their team compositions leave open.
 3. `pipeline/aggregate.py` — roles per composition (best of 120 assignments), then every aggregate the UI reads.
 
-66 of 1,740 parsed games (3.8%) were dropped as incomplete — remakes and feeds missing a game start. The manifest records the coverage and the drop count.
+60 of 1,740 parsed games (3.4%) were dropped as incomplete — remakes and feeds missing a game start. The manifest records the coverage and the drop count.
 
 ## JetBrains tooling
 

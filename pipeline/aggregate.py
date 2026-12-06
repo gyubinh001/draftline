@@ -211,7 +211,8 @@ def main() -> int:
             profile["grubs"] += game["objectives"].get("grub", {}).get(team_id, 0)
             profile["kills"] += game["kills"].get(team_id, 0)
             profile["towers"] += game["towers"].get(team_id, 0)
-            if game["duration_s"]:
+            # feeds occasionally carry a broken clock; keep averages plausible
+            if game["duration_s"] and 600 <= game["duration_s"] <= 7200:
                 profile["durations"].append(game["duration_s"])
             if game["gold15"]:
                 own = game["gold15"]["by_team"].get(team_id)
