@@ -144,3 +144,7 @@ docs/                      methodology, screenshots, inspection reports
 ## License
 
 MIT — see [LICENSE](LICENSE). Champion names and images belong to Riot Games and are used under Riot's developer policy; the GRID match data is not redistributed here.
+
+---
+
+Built by **Gyubin Hwang** ([@gyubinh001](https://github.com/gyubinh001)). Other work: the free [Release Confidence CLI](https://github.com/gyubinh001/release-confidence-cli) and the [Release Confidence Kit](https://gyubinh.gumroad.com/l/release-confidence-kit).
