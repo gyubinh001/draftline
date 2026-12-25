@@ -119,6 +119,25 @@ npm run serve       # static server on http://localhost:8080
 
 No build step, no dependencies at runtime: `index.html` loads ES modules and the JSON aggregates directly. Deploy by serving the repository root (GitHub Pages works as-is).
 
+## Judges' 60-second tour
+
+1. Open the [live demo](https://gyubinh001.github.io/draftline/). The board opens on a Bo3 with **Fearless picks (LCK / LPL)** selected and a ranked ban list on the right, each row printing its weighted parts and the sample behind them.
+2. Pick **Our team** and **Opponent** (for example Cloud9 Kia vs Gen.G Esports). Bans and picks now come from the two teams' pools; every score bar stays labelled with the part that produced it.
+3. Finish Game 1 (click a blue ban, then picks in order) and record the winner. Start Game 2: the champions picked in Game 1 are visibly locked out of both pools by the Fearless ledger.
+4. Switch to **Scouting** for the opponent's one-page brief and its Markdown export; **Champion lab** and **Replay library** show the aggregates and the 1,680 drafts behind them.
+
+## How the submission maps to the requirements
+
+| Submission Specifics item | Where it is |
+|---|---|
+| Working project (link) | Live demo above — static site, no login, data loads directly |
+| Code repository (public, MIT, license file at the root) | `https://github.com/gyubinh001/draftline` — [LICENSE](LICENSE) |
+| Demo video (up to 3 minutes, public on YouTube) | `https://youtu.be/LTjSgJKBqDc` (2:09) |
+| Methodology write-up | [`docs/methodology.md`](docs/methodology.md) |
+| JetBrains tooling explanation | [`docs/jetbrains-tools.md`](docs/jetbrains-tools.md) — WebStorm 2025.3 project, `.idea/` committed, CLI inspections in `docs/inspection/` |
+| Category | Category 2 (LoL): Macro Scouting & Draft Management System |
+| Bonus prize: Best AI-Powered Workflow Story | [`AI_SHOWCASE.md`](AI_SHOWCASE.md) |
+
 ## Repository layout
 
 ```
@@ -143,7 +162,7 @@ docs/                      methodology, screenshots, inspection reports
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Champion names and images belong to Riot Games and are used under Riot's developer policy; the GRID match data is not redistributed here.
+MIT — see [LICENSE](LICENSE). Champion names and images belong to Riot Games and are used under Riot's developer policy; the GRID match data is not redistributed here. Third-party notices are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ---
 
